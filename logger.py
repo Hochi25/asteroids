@@ -2,6 +2,7 @@ import inspect
 import json
 import math
 from datetime import datetime
+from constants import SCREEN_WIDTH, SCREEN_HEIGHT
 
 __all__ = ["log_state", "log_event"]
 
